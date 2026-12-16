@@ -2,7 +2,6 @@
 
 ## About Me
 Full Stack Developer passionate about building AI powered web applications.
-Currently building educational technology tools for UK students.
 
 ## My Projects
 
